@@ -1,0 +1,65 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+.root {
+    display: flex;
+    flex-flow: nowrap column;
+    gap: 20px;
+}
+
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    flex-flow: row nowrap;
+
+    font-family: sans-serif;
+    font-size: 2em;
+
+    background-color: beige;
+
+    gap: 20px;
+
+    height: 2em;
+}
+
+.top-bar div {
+    background-color: brown;
+}
+
+.top-bar .left {
+    flex-grow: 1;
+}
+
+.top-bar .middle {
+    flex-grow: 1;
+    text-align: center;
+}
+
+.top-bar .right {
+    flex-grow: 1;
+    margin-left: auto;
+    display: flex;
+    justify-content: right;
+}
+
+.main {
+    display: flex;
+    justify-content: center;
+
+    background-color: rgb(128, 93, 93);
+    height: 500px;
+    gap: 20px;
+}
+
+.main .side-bar {
+    background-color: black;
+    width: 200px;
+
+}
+
+.main .middle {
+    background-color: black;
+    width: 200px;
+}
