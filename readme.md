@@ -23,3 +23,4 @@ Nog uit te voeren: Chrome, Firefox en Safari; mobiel (375 px), tablet (768 px) e
 
 ## Status
 Starttemplate. Klantgegevens, afbeeldingen, echte GitHub-link, testresultaten en eventuele publicatie zijn nog niet bevestigd. Meet the Barbers en afspraken volgen later.
+
